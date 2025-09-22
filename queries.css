@@ -1,0 +1,185 @@
+/* Small Mobiles Phones */
+@media (max-width:320px) {
+    body{
+        overflow: hidden;
+    }
+    
+    header{
+        height: 10vh;
+    }
+
+    .headerImage{
+        width: 40vw;
+    }
+
+    main{
+        flex-direction: column;
+        width: 110vw;
+    }
+
+    .mainImage{
+        width: 50vw;
+        height: 40vh;
+        margin-left: 28vw;
+        margin-top: 2vw;
+    }
+
+    .leftData{
+        width: 105vw;
+        height: 40vh;
+    }
+
+    .rightData{
+        width: 105vw;
+    }
+
+    .articleData{
+        margin-top: 5vw;
+        height: 51.5vh;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 3vw;
+    }
+
+    .articleData h1{
+        font-size: 1.7rem;
+    }
+
+    .articleData p{
+        line-height: normal;
+    }
+
+    .button{
+        width: 25vw;
+    }
+
+    .logo{
+        justify-content: center;
+        gap: 3vw;
+    }
+}
+
+/* Standard Mobile Phones */
+@media (min-width:321px) and (max-width:600px) {
+    body{
+        overflow: hidden;
+        -webkit-tap-highlight-color: transparent;
+        backdrop-filter: blur(20px);
+    }
+
+    .headerImage{
+        width: 40vw;
+    }
+
+    main{
+        flex-direction: column;
+    }
+
+    .leftData{
+        width: 98vw;
+        height: 30vh;
+    }
+
+    .mainImage{
+        height: 30vh;
+        width: 80vw;
+        margin-left: 8vw;
+    }
+
+    .rightData{
+        width: 98vw;
+        height: 56vh;
+    }
+
+    .articleData{
+        margin-top:7vh;
+        height: 40vh;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    .articleData p {
+        line-height: normal;
+        text-align: center;
+        font-size: 1.2rem;
+    }
+
+    .button{
+        margin-top: 2vh;
+        width: 40vw;
+    }
+
+    .logo{
+        height: 10vh;
+        justify-content: center;
+        gap: 3vw;
+    }
+}
+
+/* Small Tablets */
+@media (min-width:601px) and (max-width:768px) {
+    .headerImage{
+        width: 30vw;
+    }
+
+    .leftData{
+        width: 45vw;
+    }
+
+    .mainImage{
+        margin-top: 20vw;
+        width: 45vw;
+        height: 40vh;
+    }
+
+    .articleData{
+        justify-content: center;
+        align-items: center;
+        gap: 3vw;
+    }
+
+    .rightData h1{
+        font-size: 2.2rem;
+        text-align: center;
+    }
+
+    .rightData p{
+        line-height: normal;
+    }
+
+    .button{
+        width: 20vw;
+    }
+
+}
+
+/* Standard Tablets */
+@media (min-width:769px) and (max-width:1024px) {
+    .leftData{
+        width: 65vw;
+    }
+
+    .mainImage{
+        height: 50vh;
+        margin-top: 15vh;
+    }
+
+    .articleData{
+        justify-content: center;
+        align-items: center;
+    }
+
+    .articleData h1{
+        font-size: 2rem;
+    }
+    
+    .articleData p{
+        line-height: normal;
+        font-size: 1.2rem;
+    }
+
+    .button{
+        width: 25vw;
+        font-size: 1.2rem;
+    }
+}
